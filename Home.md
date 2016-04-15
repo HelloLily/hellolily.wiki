@@ -1,3 +1,1 @@
-Welcome to the hellolily wiki!
-
-For installation instructions go here: [link](https://github.com/HelloLily/hellolily/wiki/Installation)
+For installation instructions go [here](https://ci.wearespindle.com/job/hellolily-develop/docs/index.html)
